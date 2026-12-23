@@ -35,8 +35,10 @@ Also: [EcoTrace India](https://github.com/mohith1402/ecotrace-india), a carbon f
 
 ## Certifications
 
-- **AWS Academy Graduate:** Cloud Architecting, Cloud Foundations, Generative AI Foundations, Machine Learning for NLP
-- **Google Cloud skill badges:** Terraform, load balancing, Kubernetes cost optimisation, data loss prevention
+- **AWS Academy Graduate:** Machine Learning Foundations, Machine Learning for NLP, Generative AI Foundations, Data Engineering, Cloud Architecting, Cloud Foundations
+- **Google Cloud skill badges:** AI agents with ADK, multi-agent workflows with Gemini, predictive analysis in BigQuery, Cloud Run, CI/CD, Terraform, Kubernetes
+
+[See all my badges on Credly](https://www.credly.com/users/mohith-kumar-reddy-b)
 
 ## Get in touch
 
