@@ -9,7 +9,7 @@ I'm a CSE (AI & ML) student at SRM, from Hyderabad. I build iPad and iPhone apps
 
 ## Featured projects
 
-- **[Litmus](https://github.com/hms2186/Litmus)**: an iPad and iPhone study app where students learn by explaining topics aloud, in writing or with Apple Pencil. Answers are graded on the device. Built with a teammate.
+- **[Litmus](https://github.com/hms2186/Litmus)**: an iPad and iPhone study app where students learn by explaining topics aloud, in writing or with Apple Pencil. Answers are graded on the device. Built with a teammate. ([website](https://litmus.litmusapp-support.workers.dev/))
   `Swift` `SwiftUI` `Foundation Models`
 - **[JurisLens](https://github.com/mohith1402/jurislens)**: answers questions about a contract, links each answer to its clause, and says when the contract doesn't cover something.
   `Python` `FastAPI` `Streamlit` `Gemini`
