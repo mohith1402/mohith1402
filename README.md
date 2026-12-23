@@ -9,6 +9,11 @@ I'm a CSE (AI & ML) student at SRM, from Hyderabad. I build iPad and iPhone apps
 
 ## Featured projects
 
+<p align="center">
+  <a href="https://litmus.litmusapp-support.workers.dev/"><img src="images/litmus-explain.jpg" width="49%" alt="Litmus on iPad: a race engineer asks the student to explain a topic"></a>
+  <a href="https://litmus.litmusapp-support.workers.dev/"><img src="images/litmus-circuit.jpg" width="49%" alt="Litmus on iPad: a focus session shown as a lap of a race circuit"></a>
+</p>
+
 - **[Litmus](https://github.com/hms2186/Litmus)**: an iPad and iPhone study app where students learn by explaining topics aloud, in writing or with Apple Pencil. Answers are graded on the device. Built with a teammate. ([website](https://litmus.litmusapp-support.workers.dev/))
   `Swift` `SwiftUI` `Foundation Models`
 - **[JurisLens](https://github.com/mohith1402/jurislens)**: answers questions about a contract, links each answer to its clause, and says when the contract doesn't cover something.
@@ -20,10 +25,18 @@ Also: [EcoTrace India](https://github.com/mohith1402/ecotrace-india), a carbon f
 
 ## Tools I use
 
-**Apps:** Swift, SwiftUI  
-**AI and backend:** Python, FastAPI, Gemini API  
-**Also:** Java, JavaScript, SQL, and AWS data tools from a 2026 virtual internship (Glue, Redshift, Athena, S3)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D84FF?style=flat-square&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+Also: SQL, and AWS data tools from a 2026 virtual internship (Glue, Redshift, Athena, S3)
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/mohithballola) · [ballolamohith1402@gmail.com](mailto:ballolamohith1402@gmail.com)
+[![Litmus website](https://img.shields.io/badge/Litmus-Visit%20website-E10600?style=for-the-badge)](https://litmus.litmusapp-support.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohithballola)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ballolamohith1402@gmail.com)
